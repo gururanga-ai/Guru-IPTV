@@ -7,10 +7,20 @@ Personal IPTV app for TV (Netflix-style home, Top 10 and most-anticipated rows, 
 Install with the **Downloader** app: enter the download link below (or its AFTVnews code) and press **Go**, then **Install**.
 
 ```
-https://github.com/gururanga-ai/Guru-IPTV/releases/latest/download/Guru-IPTV-FireOS.apk
+https://github.com/gururanga-ai/Guru-IPTV/releases/latest/download/Guru-IPTV-FireOS-share.apk
 ```
 
 Sign in on first start with your IPTV server, user name and password.
+
+This copy has no API keys built in. Add your own (free) keys in **⚙ Settings** to turn on the extras:
+
+| Key | Turns on | Get it at |
+|---|---|---|
+| TMDB | Top 10 and "Most anticipated" rows | themoviedb.org → Settings → API |
+| Wyzie Subs | Online subtitles | sub.wyzie.io |
+| Groq (optional) | Genre rows ("Tamil Crime & Action" …) | console.groq.com → API Keys |
+
+Everything else (movies, series, live TV, sneak peeks, songs and trailers) works without keys.
 
 ## Vega OS Fire TV
 
