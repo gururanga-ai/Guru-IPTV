@@ -2,6 +2,11 @@
 
 Personal IPTV app for TV (Netflix-style home, Top 10 and most-anticipated rows, sneak peeks, subtitles).
 
+## Sign-in
+
+- **Xtream Codes:** server address, user name, password.
+- **Stalker / MAG portal:** portal address (e.g. `http://host` or `http://host/c/`), the **MAC address** (`00:1A:79:…`) in the user name box, and the serial number in the password box (optional, some portals need it). The first start takes about a minute; the full catalog then downloads in the background.
+
 ## Fire TV / Android TV (Fire OS)
 
 Install with the **Downloader** app: enter the download link below (or its AFTVnews code) and press **Go**, then **Install**.
